@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp2", "WebShopApp2\WebShopApp2.csproj", "{9AAF8DE2-4CF8-4057-9832-E817AE55640F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp.Infrastructure", "WebShopApp.Infrastructure\WebShopApp.Infrastructure.csproj", "{BDB57CF9-5507-49F2-8006-CAB20EBCA71D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AAF8DE2-4CF8-4057-9832-E817AE55640F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AAF8DE2-4CF8-4057-9832-E817AE55640F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AAF8DE2-4CF8-4057-9832-E817AE55640F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AAF8DE2-4CF8-4057-9832-E817AE55640F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDB57CF9-5507-49F2-8006-CAB20EBCA71D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDB57CF9-5507-49F2-8006-CAB20EBCA71D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDB57CF9-5507-49F2-8006-CAB20EBCA71D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDB57CF9-5507-49F2-8006-CAB20EBCA71D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {315A91C1-F269-462E-8B4E-ECD44EF9949A}
+	EndGlobalSection
+EndGlobal
