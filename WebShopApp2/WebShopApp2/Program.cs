@@ -9,7 +9,7 @@ namespace WebShopApp2
     {
         public static void Main(string[] args)
         {
-            var builder = WebApplication.CreateBuilder(args);
+            var builder = Microsoft.AspNetCore.Builder.WebApplication.CreateBuilder(args);
 
             // Add services to the container.
             var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
@@ -17,7 +17,7 @@ namespace WebShopApp2
                 options.UseSqlServer(connectionString));
             builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
-            _ = builder.Services.AddDefaultIdentity<IdentityUser>(options =>
+            _ = builder.Services.AddDefaultIdentity<ApplicationUser>(options =>
             {
                 options.SignIn.RequireConfirmedAccount = false;
                 options.Password.RequireDigit = false;
@@ -56,6 +56,9 @@ namespace WebShopApp2
             app.MapRazorPages();
 
             app.Run();
+
+            {
+            }
         }
     }
 }
